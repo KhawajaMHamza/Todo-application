@@ -1,0 +1,103 @@
+body {
+  background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background: #fff;
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 32px 24px 24px 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(161, 140, 209, 0.15);
+}
+
+h1 {
+  text-align: center;
+  color: #a18cd1;
+  margin-bottom: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+#todo {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #a18cd1;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  background: #f3f0fa;
+  transition: border 0.2s;
+}
+
+#todo:focus {
+  border-color: #fbc2eb;
+}
+
+.input-group button {
+  background: #a18cd1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-group .delete-all {
+  background: #ff6f61;
+}
+
+.input-group button:hover {
+  background: #fbc2eb;
+  color: #a18cd1;
+}
+
+ul#todoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul#todoList li {
+  background: #f3f0fa;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 17px;
+  box-shadow: 0 2px 8px rgba(161, 140, 209, 0.07);
+  border: none;
+}
+
+ul#todoList li:last-child {
+  margin-bottom: 0;
+}
+
+ul#todoList button {
+  margin-left: 8px;
+  background: #a18cd1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+ul#todoList button:hover {
+  background: #ff6f61;
+}
